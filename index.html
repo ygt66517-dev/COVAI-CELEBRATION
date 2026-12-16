@@ -138,7 +138,13 @@
     .insta-grid a { position: relative; display: block; border-radius: 12px; overflow: hidden; }
     .insta-grid img { width: 100%; height: 200px; object-fit: cover; transition: transform .3s; }
     .insta-grid a:hover img { transform: scale(1.06); }
-    #insta-feed { max-width: 1000px; margin: 0 auto 30px; min-height: 0; }
+    #insta-feed {
+      width: 100%;
+      max-width: 1000px;
+      margin: 0 auto 30px;
+      min-height: 120px;
+    }
+    #insta-feed > div { width: 100%; }
 
     /* Contact */
     .contact { background: #fff; }
@@ -298,14 +304,20 @@
       <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener">@covai_celebration_events</a>
     </div>
 
-    <!-- Live Instagram feed: paste the embed code from a feed widget service here (see notes) -->
-    <div id="insta-feed"></div>
-
-    <div class="insta-grid">
-      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="/mascot-1.jpg" alt="Instagram post: mascot character"></a>
-      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="/mascot-2.jpg" alt="Instagram post: birthday celebration"></a>
-      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="/catering.jpg" alt="Instagram post: catering"></a>
+    <!--
+      INSTAGRAM FEED WIDGET
+      1. Create and publish an Instagram Feed widget in Elfsight.
+      2. Copy the unique widget ID from Elfsight's installation code.
+      3. Replace YOUR_ELFSIGHT_WIDGET_ID below with that ID.
+      Do not paste your Instagram password or access token here.
+    -->
+    <div id="insta-feed">
+      <div class="elfsight-app-YOUR_ELFSIGHT_WIDGET_ID"
+           data-elfsight-app-lazy></div>
     </div>
+
+    <!-- Elfsight widget loader: loads the hosted Instagram feed widget. -->
+    <script src="https://elfsightcdn.com/platform.js" async></script>
   </section>
 
   <!-- Contact -->
