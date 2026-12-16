@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Covai Celebration | Event Manpower, Decoration & Catering in Coimbatore</title>
+  <meta name="description" content="Covai Celebration provides event manpower, decoration, catering, and mascot entertainment for weddings, birthdays and corporate events.">
+  <style>
+    :root {
+      --black: #111111;
+      --charcoal: #1d1d1d;
+      --gold: #c9a24a;
+      --gold-light: #e8c97a;
+      --maroon: #7a1f2b;
+      --cream: #fdf8f0;
+      --text: #2b2b2b;
+      --muted: #6b6b6b;
+      --whatsapp: #25D366;
+      --insta: #E1306C;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.6;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    section { padding: 80px 8%; }
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
+    .section-title { text-align: center; margin-bottom: 14px; font-size: 2.2rem; color: var(--black); }
+    .section-sub { text-align: center; color: var(--muted); max-width: 640px; margin: 0 auto 50px; }
+    .gold-line { width: 80px; height: 3px; background: var(--gold); margin: 0 auto 20px; border-radius: 2px; }
+
+    /* Navbar */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 16px 8%;
+      background: rgba(17,17,17,0.92);
+      backdrop-filter: blur(6px);
+    }
+    .logo { color: var(--gold-light); font-family: Georgia, serif; font-size: 1.3rem; letter-spacing: 1px; }
+    .logo span { color: #fff; font-weight: normal; }
+    nav ul { display: flex; gap: 28px; list-style: none; }
+    nav ul a { color: #ddd; font-size: 0.95rem; transition: color .2s; }
+    nav ul a:hover { color: var(--gold-light); }
+
+    /* Hero */
+    .hero {
+      min-height: auto;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center;
+      background: linear-gradient(120deg, #111 0%, #1d1d1d 60%, #3a1d22 100%);
+      color: #fff; padding: 100px 8% 50px;
+    }
+    .hero h1 { font-size: 2.4rem; color: #fff; margin-bottom: 12px; }
+    .hero h1 em { color: var(--gold-light); font-style: italic; }
+    .hero p { color: #d6d6d6; font-size: 0.98rem; margin-bottom: 20px; max-width: 460px; }
+    .hero-img img { max-width: 420px; margin: 0 auto; }
+    .tagline { color: var(--gold-light) !important; letter-spacing: 2px; text-transform: uppercase; font-size: 0.9rem !important; }
+    .btn-group { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 14px 26px; border-radius: 40px; font-weight: 600; font-size: 1rem;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.25); }
+    .btn-whatsapp { background: var(--whatsapp); color: #fff; }
+    .btn-gold { background: var(--gold); color: #111; }
+    .btn-outline { border: 2px solid var(--gold-light); color: var(--gold-light); }
+    .hero-img img {
+      border-radius: 18px;
+      box-shadow: 0 25px 60px rgba(0,0,0,.45);
+      border: 4px solid rgba(201,162,74,.35);
+    }
+
+    /* About */
+    .about { background: #fff; text-align: center; }
+    .about p { max-width: 760px; margin: 0 auto; color: var(--muted); font-size: 1.05rem; }
+    .stats { display: flex; justify-content: center; gap: 60px; margin-top: 50px; flex-wrap: wrap; }
+    .stat h3 { font-size: 2.4rem; color: var(--maroon); }
+    .stat p { color: var(--muted); font-size: 0.95rem; }
+
+    /* Services */
+    .services-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 26px;
+      max-width: 1200px; margin: 0 auto;
+    }
+    .card {
+      background: #fff; border-radius: 16px; padding: 34px 28px;
+      box-shadow: 0 6px 24px rgba(0,0,0,.07);
+      border-top: 4px solid var(--gold);
+      transition: transform .25s, box-shadow .25s;
+    }
+    .card:hover { transform: translateY(-6px); box-shadow: 0 14px 34px rgba(0,0,0,.12); }
+    .icon { font-size: 2.2rem; margin-bottom: 14px; }
+    .card h3 { font-size: 1.35rem; color: var(--black); margin-bottom: 10px; }
+    .card p { color: var(--muted); font-size: 0.97rem; }
+
+    /* Catering feature */
+    .feature { background: var(--black); color: #fff; }
+    .feature .section-title { color: var(--gold-light); }
+    .feature .section-sub { color: #bbb; }
+    .feature-wrap {
+      display: grid; grid-template-columns: 1.1fr 1fr; gap: 50px; align-items: center;
+      max-width: 1200px; margin: 0 auto;
+    }
+    .feature-wrap img { border-radius: 16px; border: 3px solid var(--gold); }
+    .feature ul { list-style: none; margin-top: 20px; }
+    .feature li { padding: 10px 0; border-bottom: 1px solid #333; color: #ddd; }
+    .feature li::before { content: "✦ "; color: var(--gold); }
+
+    /* Gallery */
+    .gallery {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px;
+      max-width: 1200px; margin: 0 auto;
+    }
+    .gallery img {
+      width: 100%; height: 320px; object-fit: cover; border-radius: 14px;
+      transition: transform .3s;
+    }
+    .gallery img:hover { transform: scale(1.03); }
+
+    /* Instagram */
+    .insta { background: linear-gradient(135deg, #fdf8f0, #f6e7ef); }
+    .insta-handle { text-align: center; margin-bottom: 30px; }
+    .insta-handle a {
+      display: inline-block; padding: 12px 26px; border-radius: 40px;
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+      color: #fff; font-weight: 600;
+    }
+    .insta-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px;
+      max-width: 1000px; margin: 0 auto;
+    }
+    .insta-grid a { position: relative; display: block; border-radius: 12px; overflow: hidden; }
+    .insta-grid img { width: 100%; height: 200px; object-fit: cover; transition: transform .3s; }
+    .insta-grid a:hover img { transform: scale(1.06); }
+    #insta-feed { max-width: 1000px; margin: 0 auto 30px; min-height: 0; }
+
+    /* Contact */
+    .contact { background: #fff; }
+    .contact-wrap {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 40px;
+      max-width: 1000px; margin: 0 auto;
+    }
+    .contact-box {
+      padding: 36px; border-radius: 16px; background: var(--cream);
+      border: 1px solid #eadbc0;
+    }
+    .contact-box h3 { color: var(--black); margin-bottom: 14px; font-size: 1.5rem; }
+    .contact-box p { color: var(--muted); margin-bottom: 18px; }
+    .contact-item { margin-bottom: 14px; color: var(--text); }
+    .contact-item strong { color: var(--maroon); display: block; font-size: .85rem; text-transform: uppercase; letter-spacing: 1px; }
+
+    /* Footer */
+    footer {
+      background: var(--black); color: #bbb; text-align: center; padding: 40px 8%;
+    }
+    footer .logo { font-size: 1.5rem; margin-bottom: 10px; display: inline-block; }
+    footer p { font-size: .9rem; margin-top: 8px; }
+    footer a { color: var(--gold-light); }
+
+    /* WhatsApp floating button */
+    .wa-float {
+      position: fixed; right: 22px; bottom: 22px; z-index: 200;
+      width: 60px; height: 60px; border-radius: 50%;
+      background: var(--whatsapp); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,.3); font-size: 30px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero, .feature-wrap, .contact-wrap { grid-template-columns: 1fr; }
+      .hero { text-align: center; }
+      .hero p { margin-left: auto; margin-right: auto; }
+      .btn-group { justify-content: center; }
+      .hero h1 { font-size: 2.4rem; }
+      nav ul { display: none; }
+      section { padding: 60px 6%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">COVAI <span>CELEBRATION</span></div>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#catering">Catering</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#instagram">Instagram</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div>
+      <p class="tagline">Event Organizers · Coimbatore</p>
+      <h1>Making Every <em>Celebration</em> Unforgettable</h1>
+      <p>From manpower and decoration to catering and fun mascot entertainment, Covai Celebration takes care of every detail so you can enjoy your special day.</p>
+      <div class="btn-group">
+        <a class="btn btn-whatsapp" href="https://wa.me/918248723631?text=Hi%20Covai%20Celebration%2C%20I%27d%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
+        <a class="btn btn-outline" href="#services">Our Services</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="images/catering.jpg" alt="Covai Celebration catering buffet with chef and live food counters">
+    </div>
+  </header>
+
+  <!-- About -->
+  <section class="about">
+    <h2 class="section-title">About Covai Celebration</h2>
+    <div class="gold-line"></div>
+    <p>Covai Celebration is an event organization company that arranges skilled manpower for events and provides complete support for weddings, birthdays, corporate functions, and private parties. Good food and a great mood are at the heart of everything we do.</p>
+    <div class="stats">
+      <div class="stat"><h3>100+</h3><p>Events Organized</p></div>
+      <div class="stat"><h3>Trained</h3><p>Event Manpower</p></div>
+      <div class="stat"><h3>Full</h3><p>Event Support</p></div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <div class="gold-line"></div>
+    <p class="section-sub">Everything your event needs, handled by one trusted team.</p>
+    <div class="services-grid">
+      <div class="card">
+        <div class="icon">👥</div>
+        <h3>Event Manpower</h3>
+        <p>Trained staff for serving, hospitality, guest management, setup, and cleanup, arranged for events of every size.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🍽️</div>
+        <h3>Catering & Buffet</h3>
+        <p>Delicious buffet and catering services with fresh, hygienic preparation and professional chefs.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🎈</div>
+        <h3>Event Decoration</h3>
+        <p>Stage, flower, and theme decorations that bring your celebration to life.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧸</div>
+        <h3>Mascot & Teddy Entertainment</h3>
+        <p>Fun costume characters and teddy mascots that delight kids and guests at birthdays, functions, and launches.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catering Feature -->
+  <section class="feature" id="catering">
+    <h2 class="section-title">Catering That Delights</h2>
+    <div class="gold-line"></div>
+    <p class="section-sub">Good Food · Great Mood</p>
+    <div class="feature-wrap">
+      <img src="images/catering.jpg" alt="Buffet spread with biryani, curries and fresh salad">
+      <div>
+        <h3 style="color:#fff; font-size:1.7rem;">Buffets prepared with care</h3>
+        <ul>
+          <li>Traditional South Indian and North Indian dishes</li>
+          <li>Biryani, curries, fresh salads and chutneys</li>
+          <li>Hot chafing dish setups with professional service staff</li>
+          <li>Customized menus for weddings, birthdays and corporate events</li>
+        </ul>
+        <div class="btn-group" style="margin-top:28px;">
+          <a class="btn btn-gold" href="https://wa.me/918248723631?text=Hi%2C%20I%20want%20a%20catering%20quote." target="_blank" rel="noopener">Get a Catering Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2 class="section-title">Our Work</h2>
+    <div class="gold-line"></div>
+    <p class="section-sub">Moments from our events and our fun mascot characters.</p>
+    <div class="gallery">
+      <img src="images/mascot-1.jpg" alt="Covai Celebration mascot character at an event venue">
+      <img src="images/mascot-2.jpg" alt="Mascot character at a birthday celebration with decorated stage">
+      <img src="images/catering.jpg" alt="Catering buffet setup by Covai Celebration">
+    </div>
+  </section>
+
+  <!-- Instagram -->
+  <section class="insta" id="instagram">
+    <h2 class="section-title">Follow Us on Instagram</h2>
+    <div class="gold-line"></div>
+    <p class="section-sub">See our latest events, decorations, and celebrations.</p>
+    <div class="insta-handle">
+      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener">@covai_celebration_events</a>
+    </div>
+
+    <!-- Live Instagram feed: paste the embed code from a feed widget service here (see notes) -->
+    <div id="insta-feed"></div>
+
+    <div class="insta-grid">
+      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="images/mascot-1.jpg" alt="Instagram post: mascot character"></a>
+      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="images/mascot-2.jpg" alt="Instagram post: birthday celebration"></a>
+      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="images/catering.jpg" alt="Instagram post: catering"></a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="gold-line"></div>
+    <p class="section-sub">Tell us about your event and we will get back to you with a quote.</p>
+    <div class="contact-wrap">
+      <div class="contact-box">
+        <h3>📱 WhatsApp Us</h3>
+        <p>The fastest way to reach us for bookings, quotes, and questions.</p>
+        <a class="btn btn-whatsapp" href="https://wa.me/918248723631?text=Hi%20Covai%20Celebration%2C%20I%27d%20like%20to%20enquire." target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+      <div class="contact-box">
+        <h3>📞 Call & Connect</h3>
+        <div class="contact-item"><strong>Phone / WhatsApp</strong>+91 82487 23631</div>
+        <div class="contact-item"><strong>Instagram</strong><a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener">@covai_celebration_events</a></div>
+        <div class="contact-item"><strong>Location</strong>Coimbatore, Tamil Nadu, India</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="logo">COVAI <span>CELEBRATION</span></div>
+    <p>Good Food · Great Mood</p>
+    <p>Manpower · Decoration · Catering · Mascot Entertainment</p>
+    <p>📞 <a href="tel:+918248723631">+91 82487 23631</a> &nbsp;|&nbsp; <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener">Instagram</a></p>
+    <p>© 2026 Covai Celebration. All rights reserved.</p>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a class="wa-float" href="https://wa.me/918248723631" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+</body>
+</html>
