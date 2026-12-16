@@ -138,13 +138,7 @@
     .insta-grid a { position: relative; display: block; border-radius: 12px; overflow: hidden; }
     .insta-grid img { width: 100%; height: 200px; object-fit: cover; transition: transform .3s; }
     .insta-grid a:hover img { transform: scale(1.06); }
-    #insta-feed {
-      width: 100%;
-      max-width: 1000px;
-      margin: 0 auto 30px;
-      min-height: 120px;
-    }
-    #insta-feed > div { width: 100%; }
+    #insta-feed { max-width: 1000px; margin: 0 auto 30px; min-height: 0; }
 
     /* Contact */
     .contact { background: #fff; }
@@ -216,7 +210,7 @@
       </div>
     </div>
     <div class="hero-img">
-      <img src="/catering.jpg" alt="Covai Celebration catering buffet with chef and live food counters">
+      <img src="images/catering.jpg" alt="Covai Celebration catering buffet with chef and live food counters">
     </div>
   </header>
 
@@ -267,7 +261,7 @@
     <div class="gold-line"></div>
     <p class="section-sub">Good Food · Great Mood</p>
     <div class="feature-wrap">
-      <img src="/catering.jpg" alt="Buffet spread with biryani, curries and fresh salad">
+      <img src="images/catering.jpg" alt="Buffet spread with biryani, curries and fresh salad">
       <div>
         <h3 style="color:#fff; font-size:1.7rem;">Buffets prepared with care</h3>
         <ul>
@@ -289,9 +283,9 @@
     <div class="gold-line"></div>
     <p class="section-sub">Moments from our events and our fun mascot characters.</p>
     <div class="gallery">
-      <img src="/mascot-1.jpg" alt="Covai Celebration mascot character at an event venue">
-      <img src="/mascot-2.jpg" alt="Mascot character at a birthday celebration with decorated stage">
-      <img src="/catering.jpg" alt="Catering buffet setup by Covai Celebration">
+      <img src="images/mascot-1.jpg" alt="Covai Celebration mascot character at an event venue">
+      <img src="images/mascot-2.jpg" alt="Mascot character at a birthday celebration with decorated stage">
+      <img src="images/catering.jpg" alt="Catering buffet setup by Covai Celebration">
     </div>
   </section>
 
@@ -304,20 +298,14 @@
       <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener">@covai_celebration_events</a>
     </div>
 
-    <!--
-      INSTAGRAM FEED WIDGET
-      1. Create and publish an Instagram Feed widget in Elfsight.
-      2. Copy the unique widget ID from Elfsight's installation code.
-      3. Replace YOUR_ELFSIGHT_WIDGET_ID below with that ID.
-      Do not paste your Instagram password or access token here.
-    -->
-    <div id="insta-feed">
-      <div class="elfsight-app-YOUR_ELFSIGHT_WIDGET_ID"
-           data-elfsight-app-lazy></div>
-    </div>
+    <!-- Live Instagram feed: paste the embed code from a feed widget service here (see notes) -->
+    <div id="insta-feed"></div>
 
-    <!-- Elfsight widget loader: loads the hosted Instagram feed widget. -->
-    <script src="https://elfsightcdn.com/platform.js" async></script>
+    <div class="insta-grid">
+      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="images/mascot-1.jpg" alt="Instagram post: mascot character"></a>
+      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="images/mascot-2.jpg" alt="Instagram post: birthday celebration"></a>
+      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="images/catering.jpg" alt="Instagram post: catering"></a>
+    </div>
   </section>
 
   <!-- Contact -->
