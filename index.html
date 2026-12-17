@@ -83,6 +83,43 @@
     .stat h3 { font-size: 2.4rem; color: var(--maroon); }
     .stat p { color: var(--muted); font-size: 0.95rem; }
 
+    /* Founder message */
+    .founder { background: var(--cream); }
+    .founder-wrap {
+      display: grid; grid-template-columns: 320px 1fr; gap: 50px; align-items: center;
+      max-width: 1100px; margin: 0 auto;
+    }
+    .founder-photo img {
+      width: 100%; border-radius: 18px; border: 4px solid var(--gold);
+      box-shadow: 0 16px 40px rgba(0,0,0,.15);
+    }
+    .founder-text h2 { font-size: 2rem; color: var(--black); margin-bottom: 6px; }
+    .founder-text .welcome { color: var(--maroon); font-weight: 600; margin-bottom: 18px; font-size: 1.1rem; }
+    .founder-text p { color: var(--muted); margin-bottom: 14px; font-size: 1rem; }
+    .founder-sign { margin-top: 20px; padding-top: 16px; border-top: 2px solid var(--gold); }
+    .founder-sign strong { display: block; color: var(--black); font-family: Georgia, serif; font-size: 1.15rem; }
+    .founder-sign span { color: var(--muted); font-size: .95rem; }
+
+    /* Welcome / Founder message */
+    .welcome { background: var(--cream); }
+    .welcome-wrap {
+      display: grid; grid-template-columns: 1fr 1.6fr; gap: 50px; align-items: center;
+      max-width: 1100px; margin: 0 auto;
+    }
+    .founder-photo img {
+      width: 100%; border-radius: 18px; border: 4px solid var(--gold);
+      box-shadow: 0 18px 40px rgba(0,0,0,.15);
+    }
+    .founder-name { margin-top: 14px; text-align: center; color: var(--maroon); font-family: Georgia, serif; font-size: 1.2rem; }
+    .founder-name small { display: block; color: var(--muted); font-family: "Segoe UI", Roboto, Arial, sans-serif; font-size: .9rem; }
+    .welcome-text h2 { font-size: 2rem; color: var(--black); margin-bottom: 16px; }
+    .welcome-text p { color: var(--muted); margin-bottom: 14px; font-size: 1.02rem; }
+    .welcome-text .highlight { color: var(--maroon); font-style: italic; font-weight: 600; }
+
+    /* Insta video */
+    .insta-video { max-width: 420px; margin: 0 auto 30px; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.15); }
+    .insta-video video { width: 100%; display: block; background: #000; }
+
     /* Services */
     .services-grid {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 26px;
@@ -172,15 +209,69 @@
       box-shadow: 0 8px 20px rgba(0,0,0,.3); font-size: 30px;
     }
 
-    /* Responsive */
+    /* Responsive: tablet */
     @media (max-width: 900px) {
-      .hero, .feature-wrap, .contact-wrap { grid-template-columns: 1fr; }
+      .hero, .feature-wrap, .contact-wrap, .founder-wrap { grid-template-columns: 1fr; }
       .hero { text-align: center; }
       .hero p { margin-left: auto; margin-right: auto; }
       .btn-group { justify-content: center; }
       .hero h1 { font-size: 2.4rem; }
       nav ul { display: none; }
       section { padding: 60px 6%; }
+    }
+
+    /* Responsive: mobile phones only */
+    @media (max-width: 600px) {
+      nav { padding: 12px 5%; }
+      .logo { font-size: 1rem; }
+
+      .hero { padding: 90px 5% 40px; gap: 24px; }
+      .hero h1 { font-size: 1.9rem; }
+      .hero p { font-size: 0.95rem; }
+      .tagline { font-size: 0.75rem !important; letter-spacing: 1.5px; }
+      .hero-img img { max-width: 85%; }
+      .btn-group { flex-direction: column; }
+      .btn { width: 100%; justify-content: center; padding: 13px 18px; font-size: 0.95rem; }
+
+      section { padding: 50px 5%; }
+      .section-title { font-size: 1.7rem; }
+      .section-sub { font-size: 0.95rem; margin-bottom: 30px; }
+      .about p { font-size: 0.97rem; }
+      .stats { gap: 24px; margin-top: 30px; }
+      .stat h3 { font-size: 1.9rem; }
+
+      .founder-wrap, .welcome-wrap { grid-template-columns: 1fr; gap: 28px; }
+      .founder-photo img { max-width: 260px; margin: 0 auto; }
+      .founder-text, .welcome-text { text-align: center; }
+      .founder-text h2, .welcome-text h2 { font-size: 1.6rem; }
+      .founder-text .welcome { font-size: 1rem; }
+      .founder-text p, .welcome-text p { font-size: 0.95rem; }
+      .founder-sign { display: inline-block; }
+      .founder-name { font-size: 1.1rem; }
+
+      .services-grid { grid-template-columns: 1fr; }
+      .card { padding: 26px 22px; }
+
+      .feature-wrap { grid-template-columns: 1fr; gap: 28px; }
+      .feature h3 { font-size: 1.4rem !important; }
+      .feature .btn { width: 100%; }
+
+      .gallery { grid-template-columns: 1fr; }
+      .gallery img { height: 230px; }
+
+      .insta-video { max-width: 100%; }
+      .insta-handle a { font-size: 0.9rem; padding: 10px 18px; }
+      .insta-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+      .insta-grid img { height: 150px; }
+
+      .contact-wrap { grid-template-columns: 1fr; gap: 20px; }
+      .contact-box { padding: 24px 20px; }
+      .contact-box h3 { font-size: 1.3rem; }
+
+      footer { padding: 30px 5%; }
+      footer p { font-size: 0.85rem; }
+
+      .wa-float { width: 50px; height: 50px; font-size: 24px; right: 14px; bottom: 14px; }
     }
   </style>
 </head>
@@ -210,7 +301,7 @@
       </div>
     </div>
     <div class="hero-img">
-      <img src="/catering.jpg" alt="Covai Celebration catering buffet with chef and live food counters">
+      <img src="images/catering.jpg" alt="Covai Celebration catering buffet with chef and live food counters">
     </div>
   </header>
 
@@ -223,6 +314,43 @@
       <div class="stat"><h3>100+</h3><p>Events Organized</p></div>
       <div class="stat"><h3>Trained</h3><p>Event Manpower</p></div>
       <div class="stat"><h3>Full</h3><p>Event Support</p></div>
+    </div>
+  </section>
+
+  <!-- Founder Message -->
+  <section class="founder">
+    <div class="founder-wrap">
+      <div class="founder-photo">
+        <img src="images/founder.jpg" alt="P. M. Ramprakash, Founder of Covai Celebration">
+      </div>
+      <div class="founder-text">
+        <h2>Welcome to Covai Celebration!</h2>
+        <p class="welcome">Let's make every moment a beautiful memory!</p>
+        <p>For the past 3 years, we have been proudly creating memorable experiences in the Mascot and Event Management industry. Our vision is to make every celebration special, unique, and unforgettable.</p>
+        <p>With the support of our trusted catering partner, <strong>SVC Catering</strong>, who bring over 20 years of experience in the catering industry, we deliver quality food and exceptional event services.</p>
+        <p>Our promise is to give 100% dedication, creativity, and commitment to every event we undertake. Your happiness is our success, and your celebration is our responsibility.</p>
+        <div class="founder-sign">
+          <strong>P. M. Ramprakash</strong>
+          <span>Founder – Covai Celebration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Welcome / Co-founder message -->
+  <section class="welcome">
+    <div class="welcome-wrap">
+      <div class="founder-photo">
+        <img src="images/SVC.jpeg" alt="Vasanth, Co-Founder of Covai Celebration">
+        <p class="founder-name">Vasanth<small>Co-Founder – Covai Celebration</small></p>
+      </div>
+      <div class="welcome-text">
+        <h2>Welcome to Covai Celebration!</h2>
+        <p>For the past 3 years, we have been proudly creating memorable experiences in the Mascot and Event Management industry. Our vision is to make every celebration special, unique, and unforgettable.</p>
+        <p>With the support of our trusted catering partner, <strong>SVC Catering</strong>, who bring over 20 years of experience in the catering industry, we deliver quality food and exceptional event services.</p>
+        <p>Our promise is to give 100% dedication, creativity, and commitment to every event we undertake. <span class="highlight">Your happiness is our success, and your celebration is our responsibility.</span></p>
+        <p class="highlight">Let's make every moment a beautiful memory!</p>
+      </div>
     </div>
   </section>
 
@@ -261,7 +389,7 @@
     <div class="gold-line"></div>
     <p class="section-sub">Good Food · Great Mood</p>
     <div class="feature-wrap">
-      <img src="/catering.jpg" alt="Buffet spread with biryani, curries and fresh salad">
+      <img src="images/catering.jpg" alt="Buffet spread with biryani, curries and fresh salad">
       <div>
         <h3 style="color:#fff; font-size:1.7rem;">Buffets prepared with care</h3>
         <ul>
@@ -283,9 +411,13 @@
     <div class="gold-line"></div>
     <p class="section-sub">Moments from our events and our fun mascot characters.</p>
     <div class="gallery">
-      <img src="/mascot-1.jpg" alt="Covai Celebration mascot character at an event venue">
-      <img src="/mascot-2.jpg" alt="Mascot character at a birthday celebration with decorated stage">
-      <img src="/catering.jpg" alt="Catering buffet setup by Covai Celebration">
+      <img src="images/V1.jpg" alt="Covai Celebration mascot with a pink bear character at night event">
+      <img src="images/V2.jpg" alt="Orange bunny mascot standing at an outdoor event">
+      <img src="images/V3.jpg" alt="Pink bear mascot posing at a school event">
+      <img src="images/V4.jpg" alt="Pink bear mascot joining a sports event crowd">
+      <img src="images/V5.jpg" alt="Pink bear mascot costume being prepared">
+      <img src="images/mascot-1.jpg" alt="Covai Celebration mascot character at an event venue">
+      <img src="images/mascot-2.jpg" alt="Mascot character at a birthday celebration with decorated stage">
     </div>
   </section>
 
@@ -298,13 +430,20 @@
       <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener">@covai_celebration_events</a>
     </div>
 
-    <!-- Live Instagram feed: paste the embed code from a feed widget service here (see notes) -->
     <div id="insta-feed"></div>
 
+    <div class="insta-video">
+      <video controls preload="metadata" poster="images/catering.jpg">
+        <source src="videos/VIDEO_3.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+    </div>
+
     <div class="insta-grid">
-      <a href="https://www.instagram.com/reel/DgeN__uvnUa/?bqrl=MWI4ODgydmJybjQxZA==" target="_blank" rel="noopener"><img src="/mascot-1.jpg" alt="Instagram post: mascot character"></a>
-      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="/mascot-2.jpg" alt="Instagram post: birthday celebration"></a>
-      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="/catering.jpg" alt="Instagram post: catering"></a>
+      <a href="https://www.instagram.com/reel/DgeN__uvnUa/?bqrl=MWI4ODgydmJybjQxZA==" target="_blank" rel="noopener"><img src="images/V1.jpg" alt="Instagram post: mascot with pink bear"></a>
+      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="images/V2.jpg" alt="Instagram post: orange bunny mascot"></a>
+      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="images/V4.jpg" alt="Instagram post: event crowd with mascot"></a>
+      <a href="https://www.instagram.com/covai_celebration_events" target="_blank" rel="noopener"><img src="images/catering.jpg" alt="Instagram post: catering"></a>
     </div>
   </section>
 
